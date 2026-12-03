@@ -9,10 +9,8 @@
       "Bash(git log*)",
       "Bash(git add *)",
       "Bash(git commit *)",
-      "Bash(./pruefung/*)",
-      "Bash(node pruefung/*)",
-      "Bash(python3 pruefung/*)",
-      "Bash(bash pruefung/*)"
+      "Bash(node pruefung/g1-pruefung.js *)",
+      "Bash(node pruefung/g3-pruefung.js *)"
     ],
     "ask": [
       "Bash(git push*)",
