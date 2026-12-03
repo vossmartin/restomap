@@ -1,0 +1,12 @@
+{
+  "name": "restomap",
+  "private": true,
+  "description": "Prüfskripte für restomap (jsdom)",
+  "scripts": {
+    "pruefung:g1": "node pruefung/g1-pruefung.js index.html",
+    "pruefung:g3": "node pruefung/g3-pruefung.js index.html"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}
